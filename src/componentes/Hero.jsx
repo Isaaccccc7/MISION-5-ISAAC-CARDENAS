@@ -1,11 +1,11 @@
 
 function Hero() {
     return (
-        <section id="inicio" className="bg-azul-oscuro text-white px-6 py-20 md:py-32">
+        <section id="inicio" className="bg-azul-oscuro text-white px-6 py-20 md:py-32 animate-aparecer">
 
             <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-10">
 
-                {/* Texto principal */}
+               
                 <div className="flex-1">
 
                     <p className="text-azul-claro font-bold uppercase tracking-widest mb-4">
@@ -31,7 +31,7 @@ function Hero() {
 
                 </div>
 
-                {/* Bloque visual */}
+
                 <div className="flex-1 w-full bg-azulona rounded-xl p-8 md:p-12 text-center">
 
                     <p className="text-azul-claro font-bold mb-4">

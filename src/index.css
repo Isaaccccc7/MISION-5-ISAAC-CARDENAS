@@ -1,7 +1,5 @@
-
 @import "tailwindcss";
 
-/* modo oscuro */
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
@@ -10,6 +8,19 @@
     --color-azul-oscuro: #002B55;
     --color-fondo: #F4F7FB;
 
-    /* Tipografía */
     --font-display: Arial, sans-serif;
+
+    --animate-aparecer: aparecer 1s ease-out both;
+
+    @keyframes aparecer {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
 }
