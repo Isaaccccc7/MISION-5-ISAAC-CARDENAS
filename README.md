@@ -1,10 +1,10 @@
-Getafe CF · Pixel Perfect
+# Getafe CF · Pixel Perfect
 
-M5 · Tailwind CSS v4
+## M5 · Tailwind CSS v4
 
 Landing page del Getafe Club de Fútbol desarrollada con React y Tailwind CSS v4. Presenta una página del club con navegación, información sobre el equipo, noticias y un diseño responsive con modo oscuro.
 
-Cómo probarlo
+## Cómo probarlo
 
 Instala las dependencias: npm install
 
@@ -14,7 +14,7 @@ Abre la dirección que indica la terminal (http://localhost:5173).
 
 Verás una landing page dedicada al Getafe CF, con su escudo, una presentación principal, información sobre el club, secciones de noticias y un pie de página. También puedes cambiar entre el modo claro y oscuro mediante el botón Tema de la navegación.
 
-Uso de IA
+## Uso de IA
 
 Usé ChatGPT revisando el proyecto por partes.
 
@@ -26,7 +26,7 @@ Usé ChatGPT revisando el proyecto por partes.
 
 Fui incorporando los cambios por partes y comprobando la aplicación en el navegador. También utilicé la IA para solucionar errores en las importaciones de los componentes y para incorporar el escudo del Getafe CF en la navegación.
 
-Autopsia
+## Autopsia
 
 Utilizo la configuración CSS-first de Tailwind CSS v4 mediante @import y @theme en vez de utilizar un archivo tailwind.config.js. Elegí esta configuración porque permite definir los colores personalizados directamente en CSS.
 
